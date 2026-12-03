@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/

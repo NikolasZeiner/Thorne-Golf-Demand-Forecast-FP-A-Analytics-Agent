@@ -1,0 +1,25 @@
+sku,product_name,category,model_family,launch_date,msrp,unit_cost,discontinued_date
+DR-24A,Summit Driver 24,Drivers,Summit 24,2024-01-13,549,205.0,2026-01-10
+DR-24B,Summit Max Driver 24,Drivers,Summit 24,2024-01-13,549,210.0,2026-01-10
+DR-22A,Ridge Driver 22,Drivers,Ridge 22,2022-01-15,499,190.0,2024-01-13
+DR-26A,Apex Driver 26,Drivers,Apex 26,2026-01-10,599,225.0,
+FW-24A,Summit Fairway 24,Fairway Woods,Summit 24,2024-01-13,349,128.0,2026-01-10
+FW-26A,Apex Fairway 26,Fairway Woods,Apex 26,2026-01-10,379,140.0,
+HY-23A,Mesa Hybrid,Hybrids,Mesa 23,2023-02-04,279,98.0,2025-02-08
+HY-25A,Mesa Hybrid 25,Hybrids,Mesa 25,2025-02-08,299,105.0,
+IR-23A,Forge Irons (7-pc),Irons,Forge 23,2023-08-05,1199,455.0,2025-08-09
+IR-23B,Forge Pro Irons (7-pc),Irons,Forge 23,2023-08-05,1399,520.0,2025-08-09
+IR-25A,Forge Irons 25 (7-pc),Irons,Forge 25,2025-08-09,1299,480.0,
+IR-25B,Forge Pro Irons 25 (7-pc),Irons,Forge 25,2025-08-09,1499,545.0,
+WD-23A,Canyon Wedge,Wedges,Canyon 23,2023-03-04,179,58.0,2025-03-08
+WD-25A,Canyon Wedge 25,Wedges,Canyon 25,2025-03-08,189,61.0,
+WD-25B,Canyon Low Bounce 25,Wedges,Canyon 25,2025-03-08,189,61.0,
+PT-21A,Arroyo Blade Putter,Putters,Arroyo,2021-05-01,299,92.0,
+PT-21B,Arroyo Mallet Putter,Putters,Arroyo,2021-05-01,329,101.0,
+PT-25A,Dune Mallet Putter,Putters,Dune,2025-05-03,379,118.0,
+BL-01,Tour Ball (dozen),Golf Balls,Tour,2020-01-01,55,19.0,
+BL-02,Distance Ball (dozen),Golf Balls,Distance,2020-01-01,32,11.0,
+BL-03,Soft Ball (dozen),Golf Balls,Soft,2020-01-01,28,9.5,
+BG-01,Trail Stand Bag,Bags,Trail,2020-01-01,279,104.0,
+BG-02,Cart Bag Pro,Bags,Cart,2020-01-01,329,122.0,
+AC-01,Leather Glove,Accessories,Glove,2020-01-01,26,7.0,

@@ -1,0 +1,4 @@
+- Duplicate rows: retailer R112, April 2025 loaded twice (46 rows).
+- Returns: 40 rows with negative units are legitimate returns, not errors. Keep them, but separate gross and net units.
+- Retailer master: 2 accounts have a blank region.
+- 25 sales rows have lowercase SKU codes that won't match the product table until trimmed and uppercased.

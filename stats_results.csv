@@ -1,0 +1,5 @@
+"question","version","effect_pct"
+"Promotions","Naive comparison",68.6
+"Promotions","Controlled for season and year",30.8
+"10% discount","All weeks (includes closeouts)",-51.5
+"10% discount","Excluding closeouts",9.3

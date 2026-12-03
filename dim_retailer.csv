@@ -1,0 +1,41 @@
+retailer_id,retailer_name,channel,region
+R101,Desert Highlands CC,Green Grass,Midwest
+R102,Pinnacle Peak GC,Green Grass,Southeast
+R103,Ocotillo Club,Green Grass,
+R104,Lakeside CC,Green Grass,West
+R105,Heron Bay GC,Green Grass,Northeast
+R106,Magnolia Springs CC,Green Grass,Northeast
+R107,Stone Ridge GC,Green Grass,Southwest
+R108,Prairie Dunes Club,Green Grass,Northeast
+R109,Blue Ridge CC,Green Grass,Southwest
+R110,Harbor Links,Green Grass,Texas
+R111,Cypress Point Club,Green Grass,Southeast
+R112,Mesquite Hills GC,Green Grass,West
+R113,Oak Hollow CC,Green Grass,Southwest
+R114,Pine Valley Links,Green Grass,Northeast
+R115,Red Rock CC,Green Grass,Texas
+R116,Sandpiper GC,Green Grass,Southwest
+R117,Copper Creek CC,Green Grass,Southeast
+R118,Granite Bay GC,Green Grass,Northeast
+R119,Willow Bend CC,Green Grass,West
+R120,Eagle Crest GC,Green Grass,Southwest
+R121,Silver Lake CC,Green Grass,Midwest
+R122,Falcon Ridge GC,Green Grass,Southeast
+R123,Juniper Hills CC,Green Grass,Texas
+R124,Bayside Links,Green Grass,Southwest
+R125,Fairway Superstore - Phoenix,Off-Course Retail,Southwest
+R126,Fairway Superstore - Dallas,Off-Course Retail,
+R127,Fairway Superstore - Atlanta,Off-Course Retail,Southeast
+R128,Fairway Superstore - Chicago,Off-Course Retail,Midwest
+R129,Fairway Superstore - Boston,Off-Course Retail,Northeast
+R130,Fairway Superstore - San Diego,Off-Course Retail,West
+R131,Links Outlet - Las Vegas,Off-Course Retail,Southwest
+R132,Links Outlet - Orlando,Off-Course Retail,Southeast
+R133,Links Outlet - Denver,Off-Course Retail,West
+R134,Tee Time Sports - Houston,Off-Course Retail,Texas
+R135,Tee Time Sports - Charlotte,Off-Course Retail,Southeast
+R136,Tee Time Sports - Seattle,Off-Course Retail,West
+R137,ThorneGolf.com,Online,National
+R138,GolfGear Online,Online,National
+R139,SwingShop Online,Online,National
+R140,Marketplace Partner,Online,National

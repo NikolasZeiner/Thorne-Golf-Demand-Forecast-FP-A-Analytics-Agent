@@ -1,0 +1,28 @@
+category,model,holdout_mape,is_best
+Accessories,ETS,11,FALSE
+Accessories,ARIMA,8.9,TRUE
+Accessories,Regression,11.4,FALSE
+Bags,ETS,14.6,FALSE
+Bags,ARIMA,11.4,TRUE
+Bags,Regression,14.8,FALSE
+Drivers,ETS,79.4,FALSE
+Drivers,ARIMA,19.3,TRUE
+Drivers,Regression,50.4,FALSE
+Fairway Woods,ETS,63.5,FALSE
+Fairway Woods,ARIMA,26.3,FALSE
+Fairway Woods,Regression,11.8,TRUE
+Golf Balls,ETS,9,FALSE
+Golf Balls,ARIMA,6.3,TRUE
+Golf Balls,Regression,7.7,FALSE
+Hybrids,ETS,30.1,FALSE
+Hybrids,ARIMA,12.8,TRUE
+Hybrids,Regression,28.2,FALSE
+Irons,ETS,36.9,FALSE
+Irons,ARIMA,30.8,FALSE
+Irons,Regression,19.6,TRUE
+Putters,ETS,22.8,FALSE
+Putters,ARIMA,33.4,FALSE
+Putters,Regression,12.7,TRUE
+Wedges,ETS,29.8,TRUE
+Wedges,ARIMA,41.3,FALSE
+Wedges,Regression,46.4,FALSE
