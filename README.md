@@ -53,7 +53,7 @@ Microsoft Fabric (Lakehouse, Dataflow Gen2, Warehouse), Power BI (DAX, Power Que
 Steady categories like golf balls forecast well; launch-driven categories like wedges and drivers are harder because sales spike when a new model ships.
 
 ## Analytics agent evaluation
-![Agent evaluation](images/agent_eval.png)
+![Agent evaluation](aiAgentResults.png)
 
 | Version | Correct (of 20) | What changed |
 |---|---|---|
