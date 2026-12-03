@@ -1,6 +1,6 @@
 # Thorne Golf: Demand Forecast, FP&A & Analytics Agent
 
-> Simulated dataset for a fictional golf equipment company (Thorne Golf Co.). The cleanup, data model, SQL, DAX, forecasts, statistics, dashboard and findings are my own work.
+> Simulated dataset for a fictional golf equipment company (Thorne Golf Co.). The cleanup, data model, SQL, DAX, forecasts, statistics, dashboard and findings are my own work. The data generator and agent scaffolding were built with AI assistance (Claude); I wrote the answer key, ran and analyzed the evaluation, and wrote the business rules.
 
 **Result first:** Forecast **$32.9M** in net revenue for Nov 2026–Oct 2027 (**+8.0%** vs. the prior 12 months). The best model per category forecast 6 of 9 categories within 13% error on a 6-month holdout. 2026 revenue is flat vs. 2025 (+0.6% YTD) and **6.7% behind plan**, because the 2026 plan was built from 2025 sales without adjusting for product launch cycles. An AI agent I built answers questions about the data with SQL and scored **20/20** against my answer key after I added three business rules (18/20 without them).
 
