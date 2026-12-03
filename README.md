@@ -35,7 +35,7 @@ Microsoft Fabric (Lakehouse, Dataflow Gen2, Warehouse), Power BI (DAX, Power Que
 |---|---|
 | ![Performance](performance.png) | ![Category & Launches](CategoryLaunches.png) |
 | ![Forecast](Forecast.png) | ![Data Quality](Data_Quality.png) |
-| ![What Drives Sales](What_Drives_Sales.png) | ![Budget vs. Actual](BudgetVActual.png) |
+| ![What Drives Sales](What_Drive_Sales.png) | ![Budget vs. Actual](BudgetVActual.png) |
 
 ## Model accuracy (holdout MAPE, best model per category)
 | Category | Best model | Holdout MAPE |
