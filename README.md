@@ -4,7 +4,7 @@
 
 **Result first:** Forecast **$32.9M** in net revenue for Nov 2026–Oct 2027 (**+8.0%** vs. the prior 12 months). The best model per category forecast 6 of 9 categories within 13% error on a 6-month holdout. 2026 revenue is flat vs. 2025 (+0.6% YTD) and **6.7% behind plan**, because the 2026 plan was built from 2025 sales without adjusting for product launch cycles. An AI agent I built answers questions about the data with SQL and scored **20/20** against my answer key after I added three business rules (18/20 without them).
 
-![Budget vs. Actual](images/budget_vs_actual.png)
+![Budget vs. Actual](BudgetVActual.png)
 
 ## Business question
 How much will each product category sell over the next 12 months, which categories and channels are driving or dragging performance vs. the 2026 plan, and what actually moves sales?
@@ -33,9 +33,9 @@ Microsoft Fabric (Lakehouse, Dataflow Gen2, Warehouse), Power BI (DAX, Power Que
 ## Dashboard
 | | |
 |---|---|
-| ![Performance](images/performance.png) | ![Category & Launches](images/category_launches.png) |
-| ![Forecast](images/forecast.png) | ![Data Quality](images/data_quality.png) |
-| ![What Drives Sales](images/what_drives_sales.png) | ![Budget vs. Actual](images/budget_vs_actual.png) |
+| ![Performance](performance.png) | ![Category & Launches](Category_&_Launches.png) |
+| ![Forecast](Forecast.png) | ![Data Quality](Data_Quality.png) |
+| ![What Drives Sales](What-Drives_Sales.png) | ![Budget vs. Actual](BudgetVActual.png) |
 
 ## Model accuracy (holdout MAPE, best model per category)
 | Category | Best model | Holdout MAPE |
